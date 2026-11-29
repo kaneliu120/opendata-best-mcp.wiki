@@ -1,0 +1,30 @@
+# Food delivery datasets
+
+Restaurants, menus, prices and delivery details from food-delivery apps.
+
+11 sources in this category. Order any of them as a CSV or Excel file on OpenData Shop: [https://shop.opendata.best/collections/food-delivery](https://shop.opendata.best/collections/food-delivery). Specification index: [https://kaneliu120.github.io/datasets/food-delivery/](https://kaneliu120.github.io/datasets/food-delivery/).
+
+| Dataset on OpenData Shop | Source | Specification | Free sample | Key fields | Other channels |
+|---|---|---|---|---|---|
+| [Deliveroo Menu Data \| UK & European Restaurants, Prices & Markets](https://shop.opendata.best/products/deliveroo-menus) | deliveroo.co.uk | [spec](https://kaneliu120.github.io/datasets/deliveroo-com/) | [CSV (3 rows)](https://shop.opendata.best/samples/deliveroo-menus.csv) | `itemType`, `drnId`, `uuid`, `title`, `name`, `uname` | [Apify](https://apify.com/lentic_clockss/deliveroo-scraper) · MCP · x402 |
+| [DoorDash Restaurant & Menu Data \| Storefronts, Prices & Cuisines](https://shop.opendata.best/products/doordash-menus) | doordash.com | [spec](https://kaneliu120.github.io/datasets/doordash-com/) | [CSV (2 rows)](https://shop.opendata.best/samples/doordash-menus.csv) | `name`, `storeId`, `url`, `address`, `regionId`, `priceRange` | [Apify](https://apify.com/lentic_clockss/doordash-scraper) · MCP · x402 |
+| [Foodora Menu Data \| Nordic & Central European Restaurants & Prices](https://shop.opendata.best/products/foodora-menus) | foodora.no | [spec](https://kaneliu120.github.io/datasets/foodora-com/) | [CSV (3 rows)](https://shop.opendata.best/samples/foodora-menus.csv) | `itemType`, `id`, `code`, `vendorCode`, `slug`, `name` | [Apify](https://apify.com/lentic_clockss/foodora-scraper) · MCP · x402 |
+| [Foodpanda Menu & Review Data \| Asian Restaurant Menus & Store Ratings](https://shop.opendata.best/products/foodpanda-menus) | foodpanda.sg | [spec](https://kaneliu120.github.io/datasets/foodpanda-com/) | [CSV (3 rows)](https://shop.opendata.best/samples/foodpanda-menus.csv) | `itemType`, `code`, `vendorCode`, `id`, `slug`, `name` | [Apify](https://apify.com/lentic_clockss/foodpanda-scraper) · MCP · x402 |
+| [GrabFood & GrabMart Menu Data \| Southeast Asia Food & Groceries](https://shop.opendata.best/products/grab-menus) | food.grab.com | [spec](https://kaneliu120.github.io/datasets/grab-com/) | [CSV (2 rows)](https://shop.opendata.best/samples/grab-menus.csv) | `title`, `name`, `productId`, `url`, `price`, `id` | [Apify](https://apify.com/lentic_clockss/grab-scraper) · MCP · x402 |
+| [iFood Brazil Menu Data \| Restaurant Dishes, Prices & Merchant IDs](https://shop.opendata.best/products/ifood-menus) | ifood.com.br | [spec](https://kaneliu120.github.io/datasets/ifood-com-br/) | [CSV (3 rows)](https://shop.opendata.best/samples/ifood-menus.csv) | `itemType`, `merchantUuid`, `name`, `title`, `citySlug`, `country` | [Apify](https://apify.com/lentic_clockss/ifood-scraper) · MCP · x402 |
+| [PedidosYa Menu Data \| Latin America 15-Country Restaurants & Prices](https://shop.opendata.best/products/pedidosya-menus) | pedidosya.com.pe | [spec](https://kaneliu120.github.io/datasets/pedidosya-com/) | [CSV (3 rows)](https://shop.opendata.best/samples/pedidosya-menus.csv) | `itemType`, `market`, `partnerId`, `vendorCode`, `id`, `name` | [Apify](https://apify.com/lentic_clockss/pedidosya-scraper) · MCP |
+| [Rappi Menu & Store Data \| Latin American Restaurants, Tiendas & Prices](https://shop.opendata.best/products/rappi-menus) | rappi.com.mx | [spec](https://kaneliu120.github.io/datasets/rappi-com/) | [CSV (3 rows)](https://shop.opendata.best/samples/rappi-menus.csv) | `type`, `country`, `storeId`, `brandId`, `name`, `slug` | [Apify](https://apify.com/lentic_clockss/rappi-scraper) · MCP |
+| [Talabat Menu Data \| Middle East & Gulf Restaurant Menus & Prices](https://shop.opendata.best/products/talabat-menus) | talabat.com | [spec](https://kaneliu120.github.io/datasets/talabat-com/) | [CSV (2 rows)](https://shop.opendata.best/samples/talabat-menus.csv) | `title`, `name`, `productId`, `url`, `price`, `country` | [Apify](https://apify.com/lentic_clockss/talabat-scraper) · MCP |
+| [Uber Eats Store & Menu Data \| Restaurants, Item Prices & Delivery Coverage](https://shop.opendata.best/products/ubereats-menus) | ubereats.com | [spec](https://kaneliu120.github.io/datasets/ubereats-com/) | [CSV (3 rows)](https://shop.opendata.best/samples/ubereats-menus.csv) | `itemType`, `source`, `locale`, `domain`, `uuid`, `storeUuid` | [Apify](https://apify.com/lentic_clockss/ubereats-scraper) · MCP · x402 |
+| [Wolt Store & Menu Data \| European & Global Restaurants, Prices & Delivery Fees](https://shop.opendata.best/products/wolt-menus) | wolt.com | [spec](https://kaneliu120.github.io/datasets/wolt-com/) | [CSV (3 rows)](https://shop.opendata.best/samples/wolt-menus.csv) | `type`, `id`, `name`, `slug`, `shortDescription`, `shortDescriptionV2` | [Apify](https://apify.com/lentic_clockss/wolt-scraper) · MCP · x402 |
+
+## How to get this data
+
+1. **Spreadsheet:** open the dataset on OpenData Shop, enter the place, search or URL, choose the number of rows and see the price before you pay (the first 1,000 rows cost $5.00 per 1,000 and additional rows $3.00 per 1,000, with a $1.00 minimum; the product page shows the exact price before you pay). Standard orders usually arrive within 24–48 hours.
+2. **AI assistant:** connect the MCP server (see [Claude and Gemini MCP setup](Claude-and-Gemini-MCP-Setup)) and ask, for example, "Use opendata-best to get 10 rows from deliveroo.co.uk". Sources marked MCP are available there.
+3. **Pay per call:** sources marked x402 can be called without an account at `https://x402.opendata.best/s/<site>/v1/<endpoint>`.
+4. **Automation:** sources with an Apify link run in n8n, Make or Clay through the Apify integration with a spend cap.
+
+The specification page of each source lists every input parameter, every output field, a sanitized sample preview, pricing, limits and FAQ.
+
+See also: [all categories](Home#dataset-categories) · [Spreadsheet shop vs MCP vs x402](Spreadsheet-Shop-vs-MCP-vs-x402)
