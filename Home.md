@@ -14,7 +14,8 @@ This wiki documents the remote MCP server `https://ai.opendata.best/mcp` (for Cl
 | MCP coverage | 114 sources, 200+ endpoints, $0.005 per delivered row by default |
 | Spreadsheet datasets | 124 CSV/Excel products on [shop.opendata.best](https://shop.opendata.best) |
 | Public collectors with specification pages | 127 at [https://kaneliu120.github.io/datasets/](https://kaneliu120.github.io/datasets/) |
-| Public samples | [Hugging Face: kane120/opendata-best-public-samples](https://huggingface.co/datasets/kane120/opendata-best-public-samples) |
+| Public sample previews | [Hugging Face: kane120/opendata-best-public-samples](https://huggingface.co/datasets/kane120/opendata-best-public-samples) (source-site terms, not an open license) |
+| Open-source clients | MIT-licensed client and node packages: [opendata-best-mcp](https://github.com/kaneliu120/opendata-best-mcp), [n8n-nodes-opendata-actors](https://github.com/kaneliu120/n8n-nodes-opendata-actors), [pi-opendata-mcp](https://github.com/kaneliu120/pi-opendata-mcp), [dify-plugin-opendata-best](https://github.com/kaneliu120/dify-plugin-opendata-best), [opendata-best-action](https://github.com/kaneliu120/opendata-best-action), [opendata-postman-collection](https://github.com/kaneliu120/opendata-postman-collection) |
 | Contact | kane@opendata.best |
 
 ## Start here
