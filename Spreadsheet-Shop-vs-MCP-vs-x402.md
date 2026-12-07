@@ -6,7 +6,7 @@ OpenData Best sells the same public web data through three channels. They share 
 |---|---|---|---|
 | Who it is for | Anyone who wants a file: sales, research, operations | AI assistants and agents (Claude, Gemini CLI) | Agents and scripts that pay per call without an account |
 | Entry point | [https://shop.opendata.best](https://shop.opendata.best) | `https://ai.opendata.best/mcp` | `https://x402.opendata.best` |
-| Sources | 124 datasets in 10 collections | 114 sources, 200+ endpoints | 99 sources, 172 paid routes |
+| Sources | [Live catalog](https://shop.opendata.best/collections/all), 10 collections | [Live source list](https://ai.opendata.best/packs) | [Live route list](https://x402.opendata.best/.well-known/x402) |
 | Account | Shop account, one-time checkout | OAuth 2.1 sign-in or `odk_` API key | None; each call is paid in USDC |
 | Price | the first 1,000 rows cost $5.00 per 1,000 and additional rows $3.00 per 1,000, with a $1.00 minimum; the product page shows the exact price before you pay | $0.005 per delivered row by default, from a prepaid wallet | $0.002–$0.005 per delivered row |
 | Delivery | CSV or Excel, usually within 24–48 hours of payment | Rows returned to the assistant within the call, longer jobs continue with `get_job_results` | Rows in the HTTP response |
@@ -23,4 +23,4 @@ Automation platforms (n8n, Make, Clay) run the same collectors as Apify Actors w
 
 ## Where each dataset is documented
 
-Every one of the 127 public collectors has a specification page at `https://kaneliu120.github.io/datasets/<site>/` with all input parameters, all output fields, a sample preview, pricing and FAQ. The category pages in this wiki link each shop product to its specification page.
+Every public collector in the catalog has a specification page at `https://kaneliu120.github.io/datasets/<site>/` with all input parameters, all output fields, a sample preview, pricing and FAQ. The category pages in this wiki link each shop product to its specification page.

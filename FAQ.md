@@ -26,7 +26,7 @@ Email kane@opendata.best or use the contact page at https://shop.opendata.best/p
 
 ### How many sources are there?
 
-114 sources on the MCP server, 99 on the x402 gateway, 124 spreadsheet datasets on OpenData Shop and 127 public collectors with specification pages; the counts differ because not every source is offered on every channel.
+The numbers change as sources are added, and not every source is offered on every channel. Current lists: MCP server https://ai.opendata.best/packs, x402 gateway https://x402.opendata.best/.well-known/x402, OpenData Shop https://shop.opendata.best/collections/all, Apify Store https://apify.com/lentic_clockss.
 
 ### What are the limits per account?
 

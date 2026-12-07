@@ -2,7 +2,7 @@
 
 OpenData Best collects structured rows from public web sources on demand: product prices, marketplace listings, property listings, hotel rates, job postings, restaurant menus, event tickets, business directories, app stores and supplier directories. One row is one entity, and every channel bills per delivered row.
 
-This wiki documents the remote MCP server `https://ai.opendata.best/mcp` (for Claude, Gemini CLI and other MCP clients) and maps all **127 public Apify Actors and Workers** (including the **124 ready-made spreadsheet datasets** sold on [OpenData Shop](https://shop.opendata.best)) across **11 catalog categories**, with a link for every channel each one is published on.
+This wiki documents the remote MCP server `https://ai.opendata.best/mcp` (for Claude, Gemini CLI and other MCP clients) and maps the **public Apify Actors and Workers** (including the **ready-made spreadsheet datasets** sold on [OpenData Shop](https://shop.opendata.best)) across **11 catalog categories**, with a link for every channel each one is published on.
 
 ## Quick facts
 
@@ -11,18 +11,18 @@ This wiki documents the remote MCP server `https://ai.opendata.best/mcp` (for Cl
 | Remote MCP server | `https://ai.opendata.best/mcp` (Streamable HTTP, stateless) |
 | Free catalog endpoint | `https://ai.opendata.best/public/mcp` (no account) |
 | Sign-in | OAuth 2.1 through shop.opendata.best, or an `odk_` API key |
-| MCP coverage | 114 sources, 200+ endpoints, $0.005 per delivered row by default |
-| Spreadsheet datasets | 124 CSV/Excel products on [shop.opendata.best](https://shop.opendata.best) |
-| Public collectors with specification pages | 127 at [https://kaneliu120.github.io/datasets/](https://kaneliu120.github.io/datasets/) |
+| MCP coverage | [Live source list](https://ai.opendata.best/packs), $0.005 per delivered row by default |
+| Spreadsheet datasets | CSV/Excel products on [shop.opendata.best](https://shop.opendata.best) ([live catalog](https://shop.opendata.best/collections/all)) |
+| Public collectors with specification pages | [https://kaneliu120.github.io/datasets/](https://kaneliu120.github.io/datasets/) |
 | Public sample previews | [Hugging Face: kane120/opendata-best-public-samples](https://huggingface.co/datasets/kane120/opendata-best-public-samples) (source-site terms, not an open license) |
 | Open-source clients | MIT-licensed client and node packages: [opendata-best-mcp](https://github.com/kaneliu120/opendata-best-mcp), [n8n-nodes-opendata-actors](https://github.com/kaneliu120/n8n-nodes-opendata-actors), [pi-opendata-mcp](https://github.com/kaneliu120/pi-opendata-mcp), [dify-plugin-opendata-best](https://github.com/kaneliu120/dify-plugin-opendata-best), [opendata-best-action](https://github.com/kaneliu120/opendata-best-action), [opendata-postman-collection](https://github.com/kaneliu120/opendata-postman-collection) |
 | Contact | kane@opendata.best |
 
 ## Actors, Workers and channels
 
-**127** public Actors and Workers on Apify Store (124 with an OpenData Shop dataset plus `email-risk-validator`, `phone-number-intelligence` and `stealth-web`) · **112** RapidAPI APIs · **40** API.market APIs · **114** MCP sources · **99** x402 sources · **92** APIHub gateways · **5** npm packages
+Public Actors and Workers on [Apify Store](https://apify.com/lentic_clockss) (most with an [OpenData Shop](https://shop.opendata.best/collections/all) dataset, plus `email-risk-validator`, `phone-number-intelligence` and `stealth-web`) · RapidAPI APIs · [API.market APIs](https://api.market/store/opendata-best) · [MCP sources](https://ai.opendata.best/packs) · [x402 sources](https://x402.opendata.best/.well-known/x402) · APIHub gateways · npm packages. The linked pages show the current lists; the tables below were checked on 2026-11-30
 
-- [All 127 Apify Actors and Workers](All-Apify-Actors-and-Workers): every Actor and Worker by category with Shop, Apify, RapidAPI, API.market, MCP, x402, APIHub, Actor wiki and specification links.
+- [All Apify Actors and Workers](All-Apify-Actors-and-Workers): every Actor and Worker by category with Shop, Apify, RapidAPI, API.market, MCP, x402, APIHub, Actor wiki and specification links.
 - [API publishing channels](API-Publishing-Channels): the 8 channels, how MCP, x402, API.market and APIHub endpoints are formed, and per-channel lists.
 - Main pages: [Apify Store](https://apify.com/lentic_clockss) · [API.market store](https://api.market/store/opendata-best) · [Actor wiki directory](https://kaneliu120.github.io/wiki/apify-actors/)
 

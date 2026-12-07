@@ -5,13 +5,13 @@
 - [Spreadsheet shop vs MCP vs x402](Spreadsheet-Shop-vs-MCP-vs-x402)
 - [FAQ](FAQ)
 
-**Actors and channels (127)**
+**Actors and channels**
 - [All Apify Actors and Workers](All-Apify-Actors-and-Workers)
 - [API publishing channels](API-Publishing-Channels)
 - [Apify Store](https://apify.com/lentic_clockss)
 - [API.market store](https://api.market/store/opendata-best)
 
-**Dataset categories (127 Actors, 124 shop datasets)**
+**Dataset categories**
 - [Real estate](Real-Estate-Datasets) (31)
 - [E-commerce](E-commerce-Datasets) (23)
 - [Social media & ads](Social-Media-and-Ads-Datasets) (12)
