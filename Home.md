@@ -1,6 +1,6 @@
-# OpenData Best MCP wiki
+# OpenData Shop MCP wiki
 
-OpenData Best collects structured rows from public web sources on demand: product prices, marketplace listings, property listings, hotel rates, job postings, restaurant menus, event tickets, business directories, app stores and supplier directories. One row is one entity, and every channel bills per delivered row.
+OpenData Shop collects structured rows from public web sources on demand: product prices, marketplace listings, property listings, hotel rates, job postings, restaurant menus, event tickets, business directories, app stores and supplier directories. One row is one entity, and every channel bills per delivered row.
 
 This wiki documents the remote MCP server `https://ai.opendata.best/mcp` (for Claude, Gemini CLI and other MCP clients) and maps the **public Apify Actors and Workers** (including the **ready-made spreadsheet datasets** sold on [OpenData Shop](https://shop.opendata.best)) across **11 catalog categories**, with a link for every channel each one is published on.
 

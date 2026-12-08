@@ -1,6 +1,6 @@
 # Spreadsheet shop vs MCP vs x402
 
-OpenData Best sells the same public web data through three channels. They share the collectors, the one-row-one-entity rule and per-row billing; they differ in who calls them and how payment works.
+OpenData Shop sells the same public web data through three channels. They share the collectors, the one-row-one-entity rule and per-row billing; they differ in who calls them and how payment works.
 
 | | OpenData Shop spreadsheet | Remote MCP server | x402 REST and MCP |
 |---|---|---|---|

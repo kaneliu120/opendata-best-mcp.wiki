@@ -1,6 +1,6 @@
 # Claude and Gemini MCP setup
 
-The OpenData Best server is a remote MCP server at `https://ai.opendata.best/mcp` (Streamable HTTP, stateless, protocol versions 2025-06-18 and 2026-07-28). Clients with OAuth 2.1 support sign in through shop.opendata.best on first use, so no key needs to be copied. An `odk_` API key from [https://shop.opendata.best/pages/account/ai](https://shop.opendata.best/pages/account/ai) works everywhere else, sent as `Authorization: Bearer odk_...` or `x-api-key: odk_...`.
+The OpenData Shop server is a remote MCP server at `https://ai.opendata.best/mcp` (Streamable HTTP, stateless, protocol versions 2025-06-18 and 2026-07-28). Clients with OAuth 2.1 support sign in through shop.opendata.best on first use, so no key needs to be copied. An `odk_` API key from [https://shop.opendata.best/pages/account/ai](https://shop.opendata.best/pages/account/ai) works everywhere else, sent as `Authorization: Bearer odk_...` or `x-api-key: odk_...`.
 
 To browse the catalog first without an account, add `https://ai.opendata.best/public/mcp` instead: it answers `search_sources` and `describe_source` for free.
 
@@ -9,7 +9,7 @@ To browse the catalog first without an account, add `https://ai.opendata.best/pu
 **Claude.ai and Claude Desktop** (custom connector, OAuth, no key handling):
 
 1. Open **Settings → Connectors → Add custom connector**.
-2. Name: `OpenData Best`. Remote MCP server URL: `https://ai.opendata.best/mcp`.
+2. Name: `OpenData Shop`. Remote MCP server URL: `https://ai.opendata.best/mcp`.
 3. The first tool call opens a browser window on shop.opendata.best; sign in (or create the account) and approve access.
 
 **Claude Code**:
