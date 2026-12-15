@@ -21,7 +21,7 @@ The **Channels** column links every place the source is published: OpenData Shop
 
 ## How to get this data
 
-1. **Spreadsheet:** open the dataset on OpenData Shop, enter the place, search or URL, choose the number of rows and see the price before you pay (the first 1,000 rows cost $5.00 per 1,000 and additional rows $3.00 per 1,000, with a $1.00 minimum; the product page shows the exact price before you pay). Standard orders usually arrive within 24–48 hours.
+1. **Spreadsheet:** open the dataset on OpenData Shop, enter the place, search or URL, choose the number of rows and see the price before you pay (the first 1,000 rows cost $5.00 per 1,000 and additional rows $3.00 per 1,000, with a $1.00 minimum; the product page shows the exact price before you pay). Orders are delivered within 30 minutes of payment.
 2. **AI assistant:** connect the MCP server (see [Claude and Gemini MCP setup](Claude-and-Gemini-MCP-Setup)) and ask, for example, "Use opendata-best to get 10 rows from agoda.com". Sources with an MCP OpenAPI link are available there, through `https://ai.opendata.best/mcp` or their own `https://ai.opendata.best/s/<slug>/mcp`.
 3. **Pay per call:** sources with an x402 OpenAPI link can be called without an account at `https://x402.opendata.best/s/<slug>/v1/<endpoint>`.
 4. **API marketplaces:** sources with a RapidAPI, API.market or APIHub link can be called through that marketplace with its own key; API.market also serves MCP at `https://api.market/api/mcp/opendata-best/<productSlug>`.

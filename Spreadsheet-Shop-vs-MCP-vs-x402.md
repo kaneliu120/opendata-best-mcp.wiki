@@ -6,10 +6,10 @@ OpenData Shop sells the same public web data through three channels. They share 
 |---|---|---|---|
 | Who it is for | Anyone who wants a file: sales, research, operations | AI assistants and agents (Claude, Gemini CLI) | Agents and scripts that pay per call without an account |
 | Entry point | [https://shop.opendata.best](https://shop.opendata.best) | `https://ai.opendata.best/mcp` | `https://x402.opendata.best` |
-| Sources | [Live catalog](https://shop.opendata.best/collections/all), 10 collections | [Live source list](https://ai.opendata.best/packs) | [Live route list](https://x402.opendata.best/.well-known/x402) |
+| Sources | [Live catalog](https://shop.opendata.best/collections/all) | [Live source list](https://ai.opendata.best/packs) | [Live route list](https://x402.opendata.best/.well-known/x402) |
 | Account | Shop account, one-time checkout | OAuth 2.1 sign-in or `odk_` API key | None; each call is paid in USDC |
 | Price | the first 1,000 rows cost $5.00 per 1,000 and additional rows $3.00 per 1,000, with a $1.00 minimum; the product page shows the exact price before you pay | $0.005 per delivered row by default, from a prepaid wallet | $0.002–$0.005 per delivered row |
-| Delivery | CSV or Excel, usually within 24–48 hours of payment | Rows returned to the assistant within the call, longer jobs continue with `get_job_results` | Rows in the HTTP response |
+| Delivery | CSV or Excel, delivered within 30 minutes of payment | Rows returned to the assistant within the call, longer jobs continue with `get_job_results` | Rows in the HTTP response |
 | Size per request | 1 to 20,000 rows depending on the product | Typically 10–20 rows per call, paginated | Up to the route's row limit per call |
 | Not charged | Missing rows are credited to the account balance ([refund policy](https://shop.opendata.best/pages/refund)) | Zero-row results, failures, timeouts, re-reads | 0-row (404), invalid input (422), upstream error (502), timeout (504) |
 
